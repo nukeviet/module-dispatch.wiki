@@ -34,7 +34,7 @@
 * Nội dung công việc (*) 
 
 ## Các dữ liệu Văn bản nội bộ
-* Sổ văn bản (*) 	Thuộc Năm 2017
+* Sổ văn bản (*) 	Thuộc Năm 201X (Chọn từ danh sách)
 * Loại văn bản (*) 	
 * Số vào sổ (*) 		
 * Người soạn (*) 	
