@@ -94,7 +94,7 @@
 * Ban Tổ chức thành ủy
 * Ban Tuyên giáo thành ủy
 * Ban Quản lý các khu công nghiệp
-* Ban quản lý Khu công nghiệp Vsip
+* Ban quản lý Khu công nghiệp A
 * Hội đồng nhân dân tỉnh
 * Sở Công thương
 * Sở Giáo dục và Đào tạo
@@ -102,4 +102,4 @@
 * Lãnh đạo Đội Quản lý thị trường
 * Văn thư Đội Quản lý thị trường
 * Lãnh đạo Phòng Cảnh sát PCCC
-* UBND Phường Tân An
+* UBND Phường ABC
