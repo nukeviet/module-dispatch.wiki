@@ -3,10 +3,7 @@
 - Văn bản đến
 - Văn bản nội bộ
 
-## Xây dựng quy trình quản lý văn bản cho
-- Văn bản đi 
-- Văn bản đến
-- Văn bản nội bộ
+## [Xây dựng quy trình quản lý văn bản](https://github.com/nukeviet/module-dispatch/wiki/Quy-tr%C3%ACnh-qu%E1%BA%A3n-l%C3%BD-v%C4%83n-b%E1%BA%A3n)
 
 ## Các dữ liệu cần lưu trữ với Văn bản đi, Văn bản đến
 - Loại văn bản (*) 	
