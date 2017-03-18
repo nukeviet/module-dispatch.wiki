@@ -1,5 +1,3 @@
-# Hướng xây dựng module 
-
 ## Các chức năng chính
 - Văn bản đi 
 - Văn bản đến
