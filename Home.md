@@ -25,6 +25,7 @@
 - Thời hạn xử lý 	(ngày/tháng/năm)
 - Nơi nhận (Các phòng ban, các đơn vị trực thuộc, có thể chọn 1 nhiều hặc tất cả)
 - Đính kèm tệp tin 	
+
 **Phân công chỉ đạo**
 * Đơn vị thực hiện (*) 	
 * Thời gian hoàn thành (*) 	
