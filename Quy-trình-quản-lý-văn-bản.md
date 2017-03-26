@@ -9,4 +9,4 @@ Trường hợp công văn đã trễ hạn xử lí trên hệ thống, ngườ
 * Bước 1: Chuyên viên (người được giao nhiệm vụ) sẽ soạn thảo công văn, nhập các thông tin của công văn lên hệ thống. Tiếp đến chuyển cho lãnh đạo cơ quan phê duyệt.
 * Bước 2: Sau khi công văn được lãnh đạo cơ quan duyệt (kí duyệt) được gửi đến bộ phận văn thư.
 * Bước 3: Bộ phận văn thư tùy loại công văn mà gửi đến một hoặc nhiều đơn vị khác. Công văn gửi đi cũng có hai hình thức là yêu cầu phản hồi và chỉ gửi đi không cần phản hồi. Văn thư chuyển công văn về trạng thái **Đã được gửi**.
-Đối với công văn yêu cầu phản hồi từ nơi nhận thì bộ phận nhận được công văn đó sẽ tiến hành phản hồi lại trên hệ thống. kết quả phản hồi được lãnh đạo theo dõi.
+Đối với công văn yêu cầu phản hồi từ nơi nhận thì bộ phận nhận được công văn đó sẽ tiến hành phản hồi lại trên hệ thống. Kết quả phản hồi được lãnh đạo cơ quan theo dõi.
