@@ -1,3 +1,12 @@
-## Văn bản đi
 ## Văn bản đến
-## Văn bản nội bộ
+* Bước 1: Bộ phận văn thư tiếp nhận công văn đến, scan đưa vào hệ thống, nhập các thông tin cần thiết cho công văn. Tiếp đó văn thư chuyển công văn đến Lãnh đạo cơ quan (Trưởng phòng, giám đốc, hiệu trưởng …)
+* Bước 2: Lãnh đạo cơ quan nhận được công văn sẽ xem xét và phân cho Lãnh đạo đơn vị (Trưởng phòng ban, bộ phận) xử lí kèm theo ý kiến chỉ đạo, yêu cầu phản hồi kết quả và thời gian xử lí công văn. Lãnh đạo cơ quan sẽ theo dõi quá trình xử lí công văn của cấp dưới.
+* Bước 3: Lãnh đạo đơn vị nhận được công văn có thể trực tiếp xử lí công văn hoặc chuyển cho chuyên viên xử lí và theo dõi kết quả.
+* Bước 4: Xử lí công văn: Người xử lí công văn (chuyên viên được giao nhiệm vụ hoặc lãnh đạo đơn vị) có trách nhiệm xử lí công văn đó, phản hồi lại kết quả cho Lãnh đạo theo dõi biết. Chuyển công văn về trạng thái _Đã được xử lí_ khi đã hoàn thành công việc xử lí.
+Trường hợp công văn đã trễ hạn xử lí trên hệ thống, người xử lí công văn cần có giải trình lí do trễ hạn cho Lãnh đạo.
+
+## Văn bản đi
+* Bước 1: Chuyên viên (người được giao nhiệm vụ) sẽ soạn thảo công văn, nhập các thông tin của công văn lên hệ thống. Tiếp đến chuyển cho lãnh đạo cơ quan phê duyệt.
+* Bước 2: Sau khi công văn được lãnh đạo cơ quan duyệt (kí duyệt) được gửi đến bộ phận văn thư.
+* Bước 3: Bộ phận văn thư tùy loại công văn mà gửi đến một hoặc nhiều đơn vị khác. Công văn gửi đi cũng có hai hình thức là yêu cầu phản hồi và chỉ gửi đi không cần phản hồi. Văn thư chuyển công văn về trạng thái Đã được gửi
+Đối với công văn yêu cầu phản hồi từ nơi nhận thì bộ phận nhận được công văn đó sẽ tiến hành phản hồi lại trên hệ thống. kết quả phản hồi được lãnh đạo theo dõi.
