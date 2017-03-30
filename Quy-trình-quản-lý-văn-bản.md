@@ -68,3 +68,4 @@ Công văn gửi đi cũng có hai hình thức là yêu cầu phản hồi và 
 * Thời gian xử lý
 * Hạn xử lý
 * Kết quả (Giải trình kết quả xử lý công văn)
+
