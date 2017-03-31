@@ -39,29 +39,52 @@ Công văn gửi đi cũng có hai hình thức là yêu cầu phản hồi và 
 ### Bảng lĩnh vực
 * 	Id
 * 	Tên lĩnh vực
+Ví dụ dữ liệu: Tiêu chuẩn nhà giáo, Văn bằng chứng chỉ, Giáo dục Đào tạo ...
+
+### Bảng Loại công văn
+* 	Id
+* 	Loại công văn
+Ví dụ dữ liệu: Thông báo, khen thưởng, chỉ thị, Dự án.
+
+### Mức độ quan trọng (Đây cũng là cách gửi công văn đến các phòng ban)
+* 	Công khai: Gửi tất cả đơn vị, công khai lên cổng thông tin (Đẩy ra module văn bản pháp quy, hoặc đăng ra tin tức)
+* 	Bình thường: Gửi 145 đơn vị (có thể lựa chọn người nhận): ví dụ
+ 	 	- Chọn 1, hoặc nhiều loại phòng ban, bộ phận.
+ 	 	- Chọn 1, hoặc nhiều phòng ban, bộ phận.
+ 	 	- Chọn 1, hoặc nhiều Người
+* 	Mật: Chỉ để lưu văn bản lên hệ thống. Chỉ lưu các thông tin, không bóc văn bản ra để scan.
 
 ### Bảng công văn
-* Id
-* Số công văn
-* Kí hiệu
-* Lĩnh vực
-* Loại công văn (type 1: công văn đi; 2:công văn đến)
-* Nơi gửi (có thể gửi được nhiều nơi: list các id nơi gửi)
-* Nơi nhận
-* Người ký
-* Ngày ký
-* Ngày đến
-* Ngày có hiệu lực
-* Tiêu đề
-* Trích yếu
-* Mức độ quan trọng
-* Cần phản hồi (Yes/No)
-* Ghi chú
-* File đính kèm
-* Trạng thái
-* Link liên kết
+- Id
+- Type: loại công văn đi, đến.
+- Loại văn bản (*) 	
+- Lĩnh vực
+- Trích yếu (*) 	
+- Người ký văn bản 	
+- Người ký nháy 	
+- Mức độ quan trọng (Có 3 loại đã mô tả bên trên)
+- Số công văn (Mã hồ sơ: Mã quy định trong đơn vị)
+- Số VB đến (Nhập số ký hiệu gốc Cơ quan ban hành(ngày ban hành) hoặc số đến hoặc trích yếu)
+- Ghi chú 	
+- Thời hạn xử lý 	(ngày/tháng/năm)
+- Nơi nhận nội bộ (Lưu ID các phòng ban trong nội bộ, hoặc id của thành viên). 
+- Nơi nhận bên ngoài: Nhập địa chỉ text.
+- Đính kèm tệp tin (đính kèm được nhiều file)
+- Link liên kết nếu có.
+- Trạng thái
+- Hạn xem
+- Cần phúc đáp (Yes / NO)
 
-### Bảng phân công chỉ đạo
+### Bảng theo dõi công văn (Mỗi id tương ứng với một nơi nhận công văn)
+* Id
+* IdCV
+* Nơi nhận
+* Người nhận(có thể gửi cho nhiều người vd:1,2,3 chính là id người đó)
+* Thời gian xem
+* Lịch sử xem (lưu lại xem những ai đã xem)
+* Kết quả (Giải trình kết quả xử lý công văn)
+
+### Bảng phân công chỉ đạo, xử lý công văn
 * Id
 * IdCV
 * Đơn vị thực hiện
@@ -71,24 +94,10 @@ Công văn gửi đi cũng có hai hình thức là yêu cầu phản hồi và 
 * Người theo dõi
 * Người thực hiện
 * Nội dung công việc
+* Đính kèm tệp tin (đính kèm được nhiều file)
+(Gửi thông báo qua email, nội dung là liên kết để vào xem)
 
-### Bảng theo dõi công văn (Mỗi id tương ứng với một nơi nhận công văn)
-* Id
-* IdCV
-* Nơi nhận
-* Người nhận(có thể gửi cho nhiều người vd:1,2,3 chính là id người đó)
-* Thời gian xem
-* Hạn xem
-* Lịch sử xem (lưu lại xem những ai đã xem)
-
-### Bảng xử lý công văn
-* Id
-* IdCV
-* Nơi nhận
-* Người xử lý
-* Thời gian xử lý
-* Hạn xử lý
-* Kết quả (Giải trình kết quả xử lý công văn)
+Nguyên tắc sửa công văn, các thông tin: Nếu chưa có ai xem, cho sửa .... Đã có người xem không được sửa nữa. Nếu khi sửa phải stop, cấm các người khác vào xem.
 
 ## Các chức năng nâng cao
 ### Khởi tạo các phòng ban, và tài khoản cho nhân viên:
