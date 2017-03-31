@@ -90,3 +90,9 @@ Công văn gửi đi cũng có hai hình thức là yêu cầu phản hồi và 
 * Hạn xử lý
 * Kết quả (Giải trình kết quả xử lý công văn)
 
+## Các chức năng nâng cao
+### Khởi tạo các phòng ban, và tài khoản cho nhân viên:
+* Tạo 1 file excel mẫu để hệ thống đọc và import vào phần mềm.
+* Tab đầu tiên cần có là danh sách các phòng ban
+* Các Tab tiếp theo là danh sách các nhân viên của mỗi phòng ban.
+* Khi import các phòng ban, chưa có thì khởi tạo, có rồi thì bỏ qua, Tương tự với nhân viên.
