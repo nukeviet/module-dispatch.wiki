@@ -30,12 +30,6 @@ Công văn gửi đi cũng có hai hình thức là yêu cầu phản hồi và 
 * Tên phòng ban
 * Sắp xếp
 
-### Quản lý phòng ban
-* Id
-* ID loại phòng ban
-* Tên phòng ban
-* Sắp xếp
-
 ### Quản lý tài khoản.
 * Iduser (Lấy từ phần quản lý tài khoản mặc định)
 * ID phòng ban
