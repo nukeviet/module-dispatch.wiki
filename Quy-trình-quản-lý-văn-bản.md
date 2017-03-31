@@ -19,9 +19,33 @@ Công văn gửi đi cũng có hai hình thức là yêu cầu phản hồi và 
 Đối với công văn yêu cầu phản hồi từ nơi nhận thì bộ phận nhận được công văn đó sẽ tiến hành phản hồi lại trên hệ thống. Kết quả phản hồi được lãnh đạo cơ quan theo dõi.
 
 # Cơ sở dữ liệu
+### Quản lý loại phòng ban
+* Id
+* Tên loại phòng ban
+* Sắp xếp
+
+### Quản lý phòng ban
+* Id
+* ID loại phòng ban
+* Tên phòng ban
+* Sắp xếp
+
+### Quản lý phòng ban
+* Id
+* ID loại phòng ban
+* Tên phòng ban
+* Sắp xếp
+
+### Quản lý tài khoản.
+* Iduser (Lấy từ phần quản lý tài khoản mặc định)
+* ID phòng ban
+* Chức vụ: 1: Trưởng bộ phận, 2: Văn Thư, 3: Nhân viên
+(Iduser, ID phòng ban là khóa)
+
 ### Bảng lĩnh vực
 * 	Id
 * 	Tên lĩnh vực
+
 ### Bảng công văn
 * Id
 * Số công văn
@@ -42,6 +66,7 @@ Công văn gửi đi cũng có hai hình thức là yêu cầu phản hồi và 
 * File đính kèm
 * Trạng thái
 * Link liên kết
+
 ### Bảng phân công chỉ đạo
 * Id
 * IdCV
@@ -52,6 +77,7 @@ Công văn gửi đi cũng có hai hình thức là yêu cầu phản hồi và 
 * Người theo dõi
 * Người thực hiện
 * Nội dung công việc
+
 ### Bảng theo dõi công văn (Mỗi id tương ứng với một nơi nhận công văn)
 * Id
 * IdCV
@@ -60,6 +86,7 @@ Công văn gửi đi cũng có hai hình thức là yêu cầu phản hồi và 
 * Thời gian xem
 * Hạn xem
 * Lịch sử xem (lưu lại xem những ai đã xem)
+
 ### Bảng xử lý công văn
 * Id
 * IdCV
