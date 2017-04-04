@@ -59,6 +59,7 @@ Ví dụ dữ liệu: Thông báo, khen thưởng, chỉ thị, Dự án.
 - Type: loại công văn đi, đến.
 - Loại văn bản (*) 	
 - Lĩnh vực
+- Tiêu đề
 - Trích yếu (*) 	
 - Người ký văn bản 	
 - Người ký nháy 	
