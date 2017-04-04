@@ -67,6 +67,8 @@ Ví dụ dữ liệu: Thông báo, khen thưởng, chỉ thị, Dự án.
 - Số công văn (Mã hồ sơ: Mã quy định trong đơn vị)
 - Số VB đến (Nhập số ký hiệu gốc Cơ quan ban hành(ngày ban hành) hoặc số đến hoặc trích yếu)
 - Ghi chú 	
+- Ngày gửi 	(ngày/tháng/năm)
+- Ngày nhận 	(ngày/tháng/năm)
 - Thời hạn xử lý 	(ngày/tháng/năm)
 - Nơi nhận nội bộ (Lưu ID các phòng ban trong nội bộ, hoặc id của thành viên). 
 - Nơi nhận bên ngoài: Nhập địa chỉ text.
