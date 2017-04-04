@@ -70,8 +70,7 @@ Ví dụ dữ liệu: Thông báo, khen thưởng, chỉ thị, Dự án.
 - Ngày gửi 	(ngày/tháng/năm)
 - Ngày nhận 	(ngày/tháng/năm)
 - Thời hạn xử lý 	(ngày/tháng/năm)
-- Nơi nhận nội bộ (Lưu ID các phòng ban trong nội bộ, hoặc id của thành viên). 
-- Nơi nhận bên ngoài: Nhập địa chỉ text.
+- Nơi nhận (Nhập địa chỉ text, nơi nhận đã được ghi rõ trên công văn)
 - Đính kèm tệp tin (đính kèm được nhiều file)
 - Link liên kết nếu có.
 - Trạng thái
