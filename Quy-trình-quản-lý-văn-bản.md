@@ -67,6 +67,7 @@ Ví dụ dữ liệu: Thông báo, khen thưởng, chỉ thị, Dự án.
 - Số công văn (Mã hồ sơ: Mã quy định trong đơn vị)
 - Số VB đến (Nhập số ký hiệu gốc Cơ quan ban hành(ngày ban hành) hoặc số đến hoặc trích yếu)
 - Ghi chú 	
+- Ngày gửi 	(ngày/tháng/năm)
 - Ngày ban hành 	(ngày/tháng/năm)
 - Ngày có hiệu lực 	(ngày/tháng/năm)
 - Ngày hết hiệu lực 	(ngày/tháng/năm)
