@@ -72,11 +72,13 @@ Ví dụ dữ liệu: Thông báo, khen thưởng, chỉ thị, Dự án.
 - Ngày hết hiệu lực 	(ngày/tháng/năm)
 - Nơi soạn công văn (Nhập địa chỉ text, nơi nhận đã được ghi rõ trên công văn)
 - Nơi nhận (Nhập địa chỉ text, nơi nhận đã được ghi rõ trên công văn)
+- Phòng ban nhận (nếu là công văn đến).
 - Đính kèm tệp tin (đính kèm được nhiều file)
 - Link liên kết nếu có.
 - Trạng thái
 - Hạn xem
 - Cần phúc đáp (Yes / NO)
+- Số lượt xem công văn
 
 ### Bảng theo dõi công văn (Mỗi id tương ứng với một nơi nhận công văn)
 * Id
