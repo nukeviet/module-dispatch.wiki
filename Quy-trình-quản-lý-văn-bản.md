@@ -88,7 +88,6 @@ Ví dụ dữ liệu: Thông báo, khen thưởng, chỉ thị, Dự án.
 * Người nhận(có thể gửi cho nhiều người vd:1,2,3 chính là id người đó)
 * Thời gian xem
 * Lịch sử xem (lưu lại xem những ai đã xem)
-* Kết quả (Giải trình kết quả xử lý công văn)
 
 ### Bảng phân công chỉ đạo, xử lý công văn
 * Id
@@ -100,6 +99,7 @@ Ví dụ dữ liệu: Thông báo, khen thưởng, chỉ thị, Dự án.
 * Người theo dõi
 * Người thực hiện
 * Nội dung công việc
+* Kết quả (Giải trình kết quả xử lý công văn)
 * Đính kèm tệp tin (đính kèm được nhiều file)
 (Gửi thông báo qua email, nội dung là liên kết để vào xem)
 
