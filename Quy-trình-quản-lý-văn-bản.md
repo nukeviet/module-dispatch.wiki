@@ -84,7 +84,7 @@ Ví dụ dữ liệu: Thông báo, khen thưởng, chỉ thị, Dự án.
 ### Bảng theo dõi công văn (Mỗi id tương ứng với một nơi nhận công văn)
 * Id
 * IdCV
-* Nơi nhận
+* Nơi nhận (Id phòng ban)
 * Người nhận(có thể gửi cho nhiều người vd:1,2,3 chính là id người đó)
 * Thời gian xem
 * Lịch sử xem (lưu lại xem những ai đã xem)
